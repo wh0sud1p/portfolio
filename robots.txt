@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wh0sud1p.github.io/portfolio/sitemap.xml
