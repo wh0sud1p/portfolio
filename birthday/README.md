@@ -1,30 +1,21 @@
-# ✨ A Little Birthday Surprise
+# A Little Birthday Surprise
 
-An interactive, multi-step birthday surprise web experience built with pure HTML, CSS, and JavaScript.
+An interactive birthday-themed website experiment, not made for a real person. Built with HTML, CSS, and JavaScript.
 
-## 🌟 Features
+## Features
 
-- **5-Step Guided Experience**: Welcome → Special Day Lock → Gift Unlock → Personalized Surprise → Feedback
-- **Interactive Date Lock**: Custom accessible calendar popover to unlock the surprise on the special date
-- **Animated Gift Reveal**: Opening gift box lid, rising heart, floating balloons, falling petals/hearts, and confetti burst
-- **Word-by-Word Typed Message**: Smooth animated birthday letter with a "Skip animation" option
-- **Feedback Form**: Star rating and message composer that opens directly in the user's email client
-- **Responsive & Accessible**: Works across desktop and mobile, with `prefers-reduced-motion` support and ARIA attributes
+- Five-stage experience: welcome, date selection, unlock, birthday wish, and feedback
+- Accessible date picker for the April 29 unlock date
+- A general birthday wish with an option to skip the typing effect
+- Responsive layout, keyboard focus states, and reduced-motion support
+- Feedback opens an email draft for the visitor to review and send
 
-## 🚀 How to Use
+## Use
 
-1. Open `index.html` in any modern web browser.
-2. Click **Begin the surprise**.
-3. Select the special date from the calendar popover and unlock the gift.
-4. Click **Open the gift** to enjoy the animated birthday message.
-5. Share a star rating and note on the final feedback page.
+Open `index.html` in a modern browser, choose the unlock date, and follow the on-page steps.
 
-## 🛠️ Technologies Used
+## Technologies
 
-- **HTML5** (Semantic markup, native `<dialog>` modals)
-- **CSS3** (Custom properties, glassmorphism, keyframe animations, responsive grid)
-- **Vanilla JavaScript** (DOM manipulation, Web Audio playback, custom calendar state)
-
-## 📄 License
-
-Made with care for personal celebration.
+- HTML
+- CSS
+- Vanilla JavaScript

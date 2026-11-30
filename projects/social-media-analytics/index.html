@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="An interactive social media analytics dashboard using clearly identified sample data." />
+  <meta name="theme-color" content="#f4f5f8" />
+  <title>Signal — Social Analytics Demo</title>
+  <link rel="stylesheet" href="../shared.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__inner">
+      <a class="brand" href="../../index.html#projects"><span class="brand__mark">S</span> Signal Analytics</a>
+      <a class="back-link" href="../../index.html#projects">← Back to portfolio</a>
+    </div>
+  </header>
+  <main class="app-main">
+    <section class="page-intro">
+      <p class="eyebrow">Social media overview</p>
+      <h1 class="page-title">Understand what connects.</h1>
+      <p class="page-description">A sample analytics dashboard to explore audience growth and post performance. All figures below are illustrative demo data.</p>
+    </section>
+    <section class="surface" aria-labelledby="performance-title">
+      <div class="surface__header">
+        <div><h2 class="surface__title" id="performance-title">Performance overview</h2><p class="surface__hint">Sample account · last <span id="range-label">30</span> days</p></div>
+        <div class="filter-list" role="group" aria-label="Choose reporting range">
+          <button class="filter-button" type="button" data-range="7" aria-pressed="false">7 days</button>
+          <button class="filter-button" type="button" data-range="30" aria-pressed="true">30 days</button>
+          <button class="filter-button" type="button" data-range="90" aria-pressed="false">90 days</button>
+        </div>
+      </div>
+      <div class="metric-strip">
+        <div class="metric"><span class="metric__label">Followers</span><span class="metric__value" id="followers">12,480</span></div>
+        <div class="metric"><span class="metric__label">Reach</span><span class="metric__value" id="reach">84.2k</span></div>
+        <div class="metric"><span class="metric__label">Engagement</span><span class="metric__value" id="engagement">6.8%</span></div>
+        <div class="metric"><span class="metric__label">Posts</span><span class="metric__value" id="posts">24</span></div>
+      </div>
+    </section>
+    <div class="dashboard-grid">
+      <section class="surface" aria-labelledby="growth-title">
+        <div class="surface__header"><div><h2 class="surface__title" id="growth-title">Audience growth</h2><p class="surface__hint">Follower trend over the selected period</p></div></div>
+        <div class="chart-wrap"><svg class="chart" id="growth-chart" viewBox="0 0 720 260" role="img" aria-label="Sample follower growth chart"></svg></div>
+      </section>
+      <section class="surface" aria-labelledby="posts-title">
+        <div class="surface__header"><div><h2 class="surface__title" id="posts-title">Top posts</h2><p class="surface__hint">By reach · sample content</p></div></div>
+        <div id="top-posts"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="app-footer">Signal Analytics · Illustrative data only, not connected to a social account.</footer>
+</body>
+</html>

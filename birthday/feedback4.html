@@ -4,64 +4,51 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f8f4f1" />
-  <meta name="description" content="Share a little feedback about your birthday surprise." />
+  <meta name="theme-color" content="#f4f5f8" />
+  <meta name="description" content="Share feedback about this birthday-themed website experiment." />
   <meta property="og:title" content="A Little Feedback · A Little Birthday Surprise" />
-  <meta property="og:description" content="Share a little feedback about your birthday surprise." />
+  <meta property="og:description" content="Share feedback about this birthday-themed website experiment, not made for a real person." />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23bd7188'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='32' fill='%23fff8f4'%3E%E2%99%A1%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172554'/%3E%3Cpath d='M14 28h36v25H14zM10 19h44v10H10zM32 19v34M32 19c-10 0-13-4-10-9 4-6 10 1 10 9Zm0 0c10 0 13-4 10-9-4-6-10 1-10 9Z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
   <title>A Little Feedback · A Little Birthday Surprise</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
 
 <body>
-  <div class="balloon-layer" id="balloon-layer" aria-hidden="true"></div>
-  <div class="ambient ambient--top" aria-hidden="true"></div>
-  <div class="ambient ambient--bottom" aria-hidden="true"></div>
-
   <main class="page-shell">
     <header class="site-header">
       <a class="wordmark" href="index.html" aria-label="Little moments home">
         <span class="wordmark__icon" aria-hidden="true">l.</span>
         <span class="wordmark__text">little moments<span>made to be remembered</span></span>
       </a>
-      <div class="header-note"><span class="header-note__dot"></span> A private little surprise</div>
+      <div class="header-note">A small website experiment</div>
     </header>
 
     <nav class="step-progress" aria-label="Surprise progress">
       <ol class="step-progress__list">
-        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot">✓</span><span>Welcome</span></li>
-        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot">✓</span><span>Special Day</span></li>
-        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot">✓</span><span>Unlock</span></li>
-        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot">✓</span><span>Surprise</span></li>
+        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span>Welcome</span></li>
+        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span>Special Day</span></li>
+        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span>Unlock</span></li>
+        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span>Surprise</span></li>
         <li class="step-progress__item step-progress__item--active" aria-current="step"><span class="step-progress__dot">5</span><span>Feedback</span></li>
       </ol>
     </nav>
 
     <div class="experience">
-      <aside class="art-panel" aria-label="A little magic is tucked inside">
+      <aside class="art-panel" aria-label="Gift illustration">
         <div class="art-panel__top">
-          <span class="art-panel__seal" aria-hidden="true">♡</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 7v14"/><path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5C10 6 12 7 12 7Zm0 0h4.5A2.5 2.5 0 1 0 14 4.5C14 6 12 7 12 7Z"/></svg>
           <span>THE LITTLE SURPRISE</span>
           <span class="art-panel__number">NO. 02</span>
         </div>
         <div class="artwork" aria-hidden="true">
-          <span class="artwork__orbit artwork__orbit--outer"></span>
-          <span class="artwork__orbit artwork__orbit--inner"></span>
-          <span class="artwork__star artwork__star--one">✦</span>
-          <span class="artwork__star artwork__star--two">✧</span>
-          <span class="artwork__star artwork__star--three">✦</span>
-          <span class="artwork__petal artwork__petal--one"></span>
-          <span class="artwork__petal artwork__petal--two"></span>
-          <span class="artwork__petal artwork__petal--three"></span>
           <div class="gift">
             <span class="gift__lid"></span>
             <span class="gift__box"></span>
             <span class="gift__ribbon"></span>
             <span class="gift__bow gift__bow--left"></span>
             <span class="gift__bow gift__bow--right"></span>
-            <span class="gift__heart">♡</span>
           </div>
         </div>
         <div class="art-panel__message">
@@ -76,22 +63,22 @@
           <a class="text-button feedback-portfolio" href="../index.html">← &nbsp; Back to portfolio</a>
           <p class="content-kicker"><span></span> One last little thing</p>
           <h1 id="feedback-title">How did you like your surprise?</h1>
-          <p class="content-copy">Your thoughts would make me smile. ♡</p>
+          <p class="content-copy">Your thoughts and ideas are welcome.</p>
 
           <form class="feedback-form" id="feedback-form">
             <fieldset class="feedback-rating">
               <legend>Rate your birthday surprise</legend>
               <div class="feedback-rating__stars">
                 <input class="feedback-rating__input" type="radio" id="rating-5" name="rating" value="5" aria-label="5 out of 5 stars" required />
-                <label class="feedback-rating__star" for="rating-5" title="5 out of 5 stars">★</label>
+                <label class="feedback-rating__star" for="rating-5" title="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg></label>
                 <input class="feedback-rating__input" type="radio" id="rating-4" name="rating" value="4" aria-label="4 out of 5 stars" required />
-                <label class="feedback-rating__star" for="rating-4" title="4 out of 5 stars">★</label>
+                <label class="feedback-rating__star" for="rating-4" title="4 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg></label>
                 <input class="feedback-rating__input" type="radio" id="rating-3" name="rating" value="3" aria-label="3 out of 5 stars" required />
-                <label class="feedback-rating__star" for="rating-3" title="3 out of 5 stars">★</label>
+                <label class="feedback-rating__star" for="rating-3" title="3 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg></label>
                 <input class="feedback-rating__input" type="radio" id="rating-2" name="rating" value="2" aria-label="2 out of 5 stars" required />
-                <label class="feedback-rating__star" for="rating-2" title="2 out of 5 stars">★</label>
+                <label class="feedback-rating__star" for="rating-2" title="2 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg></label>
                 <input class="feedback-rating__input" type="radio" id="rating-1" name="rating" value="1" aria-label="1 out of 5 stars" required />
-                <label class="feedback-rating__star" for="rating-1" title="1 out of 5 stars">★</label>
+                <label class="feedback-rating__star" for="rating-1" title="1 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg></label>
               </div>
             </fieldset>
 
@@ -123,8 +110,7 @@
 
     <footer class="page-footer">
       <span>MADE WITH CARE</span>
-      <span class="page-footer__flower" aria-hidden="true">✿</span>
-      <span>SEALED WITH LOVE</span>
+      <span>INTERACTIVE WEB PROJECT</span>
     </footer>
   </main>
 </body>

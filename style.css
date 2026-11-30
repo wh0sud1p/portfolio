@@ -242,9 +242,13 @@ body {
 
 .hero__grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: 56px;
+}
+
+.hero__grid > * {
+  min-width: 0;
 }
 
 .badge {
@@ -680,12 +684,23 @@ body {
 }
 
 .project-card__banner {
-  display: grid;
-  min-height: 96px;
-  place-items: center;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1.72;
   border-bottom: 1px solid var(--border);
   background: var(--surface-muted);
-  color: var(--accent);
+}
+
+.project-card__banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 200ms ease-out;
+}
+
+.project-card__banner:hover img {
+  transform: scale(1.015);
 }
 
 .project-card__body {
@@ -951,7 +966,7 @@ body {
   .hero__grid,
   .about__grid,
   .contact__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero__grid {

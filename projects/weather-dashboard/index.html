@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A responsive weather dashboard demo with live forecasts from Open-Meteo." />
+  <meta name="theme-color" content="#f4f5f8" />
+  <title>Weather — Local Forecast</title>
+  <link rel="stylesheet" href="../shared.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__inner">
+      <a class="brand" href="../../index.html#projects"><span class="brand__mark">W</span> Weather</a>
+      <a class="back-link" href="../../index.html#projects">← Back to portfolio</a>
+    </div>
+  </header>
+  <main class="app-main">
+    <section class="page-intro">
+      <p class="eyebrow">Live forecast</p>
+      <h1 class="page-title">Weather, at a glance.</h1>
+      <p class="page-description">Look up a city for current conditions and the next hours. Forecast data is provided by Open-Meteo.</p>
+    </section>
+    <section class="surface" aria-labelledby="weather-title">
+      <div class="surface__header">
+        <div><h2 class="surface__title" id="weather-title">Local forecast</h2><p class="surface__hint" id="updated-at">Starting with Kolkata</p></div>
+      </div>
+      <form class="weather-search" id="weather-search">
+        <div class="field"><label for="city-input">City</label><input id="city-input" name="city" value="Kolkata" autocomplete="off" required /></div>
+        <button class="button" type="submit">Search</button>
+      </form>
+      <p class="status-message" id="weather-status" role="status" aria-live="polite"></p>
+      <div id="weather-content" hidden>
+        <div class="weather-current">
+          <div>
+            <p class="weather-place" id="weather-place"></p>
+            <p class="weather-temperature"><span id="temperature">--</span><span aria-hidden="true">°</span></p>
+            <p class="weather-condition" id="condition"></p>
+          </div>
+          <div class="weather-details">
+            <div class="weather-detail"><span class="weather-detail__label">Feels like</span><span class="weather-detail__value" id="feels-like">--</span></div>
+            <div class="weather-detail"><span class="weather-detail__label">Humidity</span><span class="weather-detail__value" id="humidity">--</span></div>
+            <div class="weather-detail"><span class="weather-detail__label">Wind</span><span class="weather-detail__value" id="wind">--</span></div>
+            <div class="weather-detail"><span class="weather-detail__label">Precipitation</span><span class="weather-detail__value" id="precipitation">--</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="surface" aria-labelledby="hourly-title">
+      <div class="surface__header"><div><h2 class="surface__title" id="hourly-title">Coming up</h2><p class="surface__hint">Hourly forecast in local time</p></div></div>
+      <div class="hourly-list" id="hourly-list" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="app-footer">Weather data: Open-Meteo · This demo does not store your searches.</footer>
+</body>
+</html>
