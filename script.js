@@ -1,32 +1,5 @@
 "use strict";
 
-// Theme Toggle
-const htmlEl = document.documentElement;
-const themeToggle = document.getElementById("theme-toggle");
-const savedTheme = localStorage.getItem("portfolio-theme");
-
-if (savedTheme) {
-  htmlEl.setAttribute("data-theme", savedTheme);
-  updateThemeIcon(savedTheme);
-}
-
-function updateThemeIcon(theme) {
-  if (!themeToggle) return;
-  const icon = themeToggle.querySelector("i");
-  if (!icon) return;
-  icon.className = theme === "light" ? "fa-solid fa-moon" : "fa-solid fa-sun";
-}
-
-if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    const current = htmlEl.getAttribute("data-theme") || "dark";
-    const next = current === "dark" ? "light" : "dark";
-    htmlEl.setAttribute("data-theme", next);
-    localStorage.setItem("portfolio-theme", next);
-    updateThemeIcon(next);
-  });
-}
-
 // Mobile Menu
 const hamburger = document.getElementById("hamburger");
 const navLinks = document.getElementById("nav-links");
@@ -36,12 +9,14 @@ if (hamburger && navLinks) {
   hamburger.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
     hamburger.setAttribute("aria-expanded", String(isOpen));
+    hamburger.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
   });
 
   navItems.forEach((link) => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("open");
       hamburger.setAttribute("aria-expanded", "false");
+      hamburger.setAttribute("aria-label", "Open navigation menu");
     });
   });
 }
@@ -66,46 +41,6 @@ window.addEventListener("scroll", () => {
     }
   });
 });
-
-// Hero Typing Effect
-const typingEl = document.getElementById("typing-text");
-const roles = [
-  "Full-Stack Web Developer",
-  "UI / UX Enthusiast",
-  "Frontend Architect",
-  "Creative Problem Solver",
-];
-
-if (typingEl) {
-  let roleIndex = 0;
-  let charIndex = 0;
-  let deleting = false;
-
-  function tick() {
-    const currentRole = roles[roleIndex];
-    if (deleting) {
-      charIndex -= 1;
-      typingEl.textContent = currentRole.slice(0, charIndex);
-    } else {
-      charIndex += 1;
-      typingEl.textContent = currentRole.slice(0, charIndex);
-    }
-
-    let delay = deleting ? 45 : 85;
-    if (!deleting && charIndex === currentRole.length) {
-      deleting = true;
-      delay = 1600;
-    } else if (deleting && charIndex === 0) {
-      deleting = false;
-      roleIndex = (roleIndex + 1) % roles.length;
-      delay = 350;
-    }
-
-    window.setTimeout(tick, delay);
-  }
-
-  tick();
-}
 
 // Scroll Reveal via IntersectionObserver
 const revealEls = document.querySelectorAll(".reveal");
@@ -144,6 +79,25 @@ filterButtons.forEach((btn) => {
   });
 });
 
+// Birthday Project Preview Dialog
+const birthdayProjectLink = document.getElementById("birthday-project-link");
+const projectGate = document.getElementById("project-gate");
+const closeProjectGate = document.getElementById("close-project-gate");
+const openBirthdayProject = document.getElementById("open-birthday-project");
+
+if (birthdayProjectLink && projectGate && closeProjectGate && openBirthdayProject) {
+  birthdayProjectLink.addEventListener("click", (event) => {
+    event.preventDefault();
+    projectGate.showModal();
+  });
+
+  closeProjectGate.addEventListener("click", () => projectGate.close());
+
+  openBirthdayProject.addEventListener("click", () => {
+    window.location.href = birthdayProjectLink.href;
+  });
+}
+
 // Copy Email
 const copyEmailBtn = document.getElementById("copy-email-btn");
 if (copyEmailBtn) {
@@ -157,8 +111,15 @@ if (copyEmailBtn) {
           label.textContent = "Copy Email Address";
         }, 2000);
       }
-    } catch {
-      // Fallback ignored if clipboard blocked
+    } catch (error) {
+      const label = copyEmailBtn.querySelector("span");
+      if (label) {
+        label.textContent = "Copy unavailable";
+        window.setTimeout(() => {
+          label.textContent = "Copy Email Address";
+        }, 2000);
+      }
+      console.error("Unable to copy the email address.", error);
     }
   });
 }

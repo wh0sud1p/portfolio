@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f4f1" />
+  <meta name="description" content="One little thing first: choose the special day." />
+  <meta property="og:title" content="The Special Day · A Little Birthday Surprise" />
+  <meta property="og:description" content="One little thing first: choose the special day." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23bd7188'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='32' fill='%23fff8f4'%3E%E2%99%A1%3C/text%3E%3C/svg%3E" />
+  <title>The Special Day · A Little Birthday Surprise</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="balloon-layer" id="balloon-layer" aria-hidden="true"></div>
+  <div class="ambient ambient--top" aria-hidden="true"></div>
+  <div class="ambient ambient--bottom" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Little moments home">
+        <span class="wordmark__icon" aria-hidden="true">l.</span>
+        <span class="wordmark__text">little moments<span>made to be remembered</span></span>
+      </a>
+      <div class="header-note"><span class="header-note__dot"></span> A private little surprise</div>
+    </header>
+
+    <nav class="step-progress" aria-label="Surprise progress">
+      <ol class="step-progress__list">
+        <li class="step-progress__item step-progress__item--done"><span class="step-progress__dot">✓</span><span>Welcome</span></li>
+        <li class="step-progress__item step-progress__item--active" aria-current="step"><span class="step-progress__dot">2</span><span>Special Day</span></li>
+        <li class="step-progress__item"><span class="step-progress__dot">3</span><span>Unlock</span></li>
+        <li class="step-progress__item"><span class="step-progress__dot">4</span><span>Surprise</span></li>
+        <li class="step-progress__item"><span class="step-progress__dot">5</span><span>Feedback</span></li>
+      </ol>
+    </nav>
+
+    <div class="experience">
+      <aside class="art-panel" aria-label="A little magic is tucked inside">
+        <div class="art-panel__top">
+          <span class="art-panel__seal" aria-hidden="true">♡</span>
+          <span>THE LITTLE SURPRISE</span>
+          <span class="art-panel__number">NO. 01</span>
+        </div>
+        <div class="artwork" aria-hidden="true">
+          <span class="artwork__orbit artwork__orbit--outer"></span>
+          <span class="artwork__orbit artwork__orbit--inner"></span>
+          <span class="artwork__star artwork__star--one">✦</span>
+          <span class="artwork__star artwork__star--two">✧</span>
+          <span class="artwork__star artwork__star--three">✦</span>
+          <span class="artwork__petal artwork__petal--one"></span>
+          <span class="artwork__petal artwork__petal--two"></span>
+          <span class="artwork__petal artwork__petal--three"></span>
+          <div class="gift">
+            <span class="gift__lid"></span>
+            <span class="gift__box"></span>
+            <span class="gift__ribbon"></span>
+            <span class="gift__bow gift__bow--left"></span>
+            <span class="gift__bow gift__bow--right"></span>
+            <span class="gift__heart">♡</span>
+          </div>
+        </div>
+        <div class="art-panel__message">
+          <p class="art-panel__eyebrow">A MOMENT TO KEEP</p>
+          <p>A little magic<br />is tucked <em>inside.</em></p>
+        </div>
+        <span class="art-panel__caption">PREPARED WITH LOVE · OPEN WHEN READY</span>
+      </aside>
+
+      <div class="experience__content">
+        <section class="screen screen--active" id="password-screen" aria-labelledby="password-title">
+          <p class="content-kicker"><span></span> One little thing first</p>
+          <h1 id="password-title">When is the <em>special day?</em></h1>
+          <p class="content-copy">
+            Enter the special date when our journey together began. ❤️
+          </p>
+
+          <form class="date-form" id="date-form">
+            <div class="date-picker" id="date-picker">
+              <button
+                class="date-picker__trigger"
+                id="date-picker-trigger"
+                type="button"
+                aria-labelledby="date-picker-label"
+                aria-haspopup="dialog"
+                aria-expanded="false"
+                aria-controls="calendar-popover"
+                aria-describedby="date-hint date-feedback"
+              >
+                <svg class="date-picker__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3.5" y="5.5" width="17" height="15" rx="2.5"></rect>
+                  <path d="M7.5 3.5v4M16.5 3.5v4M3.5 10h17"></path>
+                </svg>
+                <span class="date-picker__value" id="date-picker-label">Choose a date</span>
+                <span class="date-picker__hint" aria-hidden="true">Open calendar</span>
+              </button>
+              <div
+                class="calendar-popover"
+                id="calendar-popover"
+                role="dialog"
+                aria-modal="false"
+                aria-labelledby="calendar-title"
+                hidden
+              >
+                <h2 class="calendar__title" id="calendar-title">Choose month &amp; day</h2>
+                <label class="calendar__month-label" for="calendar-month">Month</label>
+                <select class="calendar__month" id="calendar-month">
+                  <option value="" selected>Choose a month</option>
+                  <option value="0">January</option>
+                  <option value="1">February</option>
+                  <option value="2">March</option>
+                  <option value="3">April</option>
+                  <option value="4">May</option>
+                  <option value="5">June</option>
+                  <option value="6">July</option>
+                  <option value="7">August</option>
+                  <option value="8">September</option>
+                  <option value="9">October</option>
+                  <option value="10">November</option>
+                  <option value="11">December</option>
+                </select>
+                <div class="calendar__days" id="calendar-days" hidden>
+                  <div class="calendar__weekdays" aria-hidden="true">
+                    <span>Su</span><span>Mo</span><span>Tu</span><span>We</span>
+                    <span>Th</span><span>Fr</span><span>Sa</span>
+                  </div>
+                  <div
+                    class="calendar__grid"
+                    id="calendar-grid"
+                    role="group"
+                    aria-label="Days in the selected month"
+                  ></div>
+                </div>
+                <p class="calendar__note" id="calendar-note">Choose a month, then tap the day.</p>
+              </div>
+            </div>
+            <p class="date-form__hint" id="date-hint">Choose the month and day. The year doesn’t matter.</p>
+            <p class="date-form__feedback" id="date-feedback" aria-live="polite"></p>
+            <button class="button" type="submit">
+              <span>Unlock your surprise</span>
+              <span class="button__arrow" aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <a class="text-button" id="back-button" href="index.html">← &nbsp; Back to the welcome</a>
+        </section>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>MADE WITH CARE</span>
+      <span class="page-footer__flower" aria-hidden="true">✿</span>
+      <span>SEALED WITH LOVE</span>
+    </footer>
+  </main>
+
+  <dialog class="error-dialog" id="date-error-dialog" aria-labelledby="date-error-title">
+    <span class="error-dialog__icon" aria-hidden="true">♡</span>
+    <p class="error-dialog__eyebrow">A LITTLE HINT</p>
+    <h2 id="date-error-title">Oops, not quite!</h2>
+    <p class="error-dialog__copy">That isn’t the special date. Give it another try, lovely.</p>
+    <button class="button error-dialog__button" id="close-error-dialog" type="button" autofocus>
+      Try again <span class="button__arrow" aria-hidden="true">↗</span>
+    </button>
+  </dialog>
+</body>
+
+</html>
